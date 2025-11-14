@@ -1,0 +1,41 @@
+body{
+    background-color: #1B1A1E;
+    margin: 0;
+}
+
+#a1_div{
+    background-color: #3E3A47;
+    width: 500px;
+    height: 800px;
+    margin-left: 10%;
+    margin-top: 5%;
+    padding-top: 20px;
+}
+
+#name{
+    color: #BDA35F;
+    text-align: center;
+    /* border: dotted    black 2px; */
+    /* margin-top: 10px; */
+    padding-top: 20px;
+    font-family: 'Cinzel', serif;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+hr{
+    width: 90%;
+    border: 1px solid #E9E4DA;
+}
+
+#a1{
+
+    height: 500px;
+    margin-left: 10%;
+    border: solid #E9E4DA 10px;
+}
+#text{
+    margin-left: 5%;
+    color: #E9E4DA;
+    font-family: 'Crimson Pro', serif;
+}
